@@ -1,17 +1,17 @@
 {
   "product": "Just-DS",
-  "version": "1.1.1",
-  "url": "https://deesser.voltamix.studio/downloads/Just-DS-1.1.1-macOS.pkg",
-  "sha256": "0c18c88c17acf8a878225f763661d57491e8d040d82531bf39e7e9e89fdf9a39",
-  "bundleUrl": "https://deesser.voltamix.studio/downloads/Just-DS-1.1.1-macOS-update.zip",
-  "bundleSha256": "e40beac1c6b98557f38d53f2b065cab138d2e9c52de9b7a102d6a0df23f88a33",
+  "version": "1.1.2",
+  "url": "https://deesser.voltamix.studio/downloads/Just-DS-1.1.2-macOS.pkg",
+  "sha256": "e192713039ae035c7aa87204b8e81e463d2bdb57e70c9b4616d8f2c258da56ab",
+  "bundleUrl": "https://deesser.voltamix.studio/downloads/Just-DS-1.1.2-macOS-update.zip",
+  "bundleSha256": "53cf0802e827a9c7cfd6a01f9fa4cbbc55e077c10a6b61aec27cb2181ff924fb",
   "notes": {
-    "ko": "* In / OUT 기능 일부 개선",
-    "en": "* Some improvements to In / OUT"
+    "ko": "* ㅌ 입소리 감지 강화 (입술 클릭, ㄲ·ㄸ)\n* 노래 중간의 짧은 입소리도 잡도록 개선",
+    "en": "* Stronger mouth-click detection (lip clicks, tense stops)\n* Catches short clicks inside sung notes"
   },
   "windows": {
-    "version": "1.1.1",
-    "url": "https://deesser.voltamix.studio/downloads/Just-DS-1.1.1-Windows-Setup.exe",
-    "sha256": "edf2c508952c7a3bd88cb0d36e4c4ceec0848f10712ed8e48129cef0325de486"
+    "version": "1.1.2",
+    "url": "https://deesser.voltamix.studio/downloads/Just-DS-1.1.2-Windows-Setup.exe",
+    "sha256": "25acfc7427dae92d940d329f20b8cc0eb40d29c350b8f975736cfb502fce8a93"
   }
 }
