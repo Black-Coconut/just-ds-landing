@@ -11,7 +11,7 @@ export const OG_VERSION = "2"; // bump after changing public/og/*.png so X / Kak
    ============================================================ */
 export const DOWNLOADS = {
   windows: "/downloads/Just-DS-1.1.2-Windows-Setup.exe", // public/downloads/ (Inno Setup installer, VST3)
-  mac: "/downloads/Just-DS-1.1.2-macOS.pkg", // public/downloads/ (notarized pkg from the plug-in repo's dist/)
+  mac: "/downloads/Just-DS-1.1.1-macOS.pkg", // public/downloads/ (notarized pkg from the plug-in repo's dist/)
 } as const;
 
 export type Platform = keyof typeof DOWNLOADS;
